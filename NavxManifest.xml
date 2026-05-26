@@ -1,0 +1,17 @@
+<Package xmlns="http://schemas.microsoft.com/navx/2015/manifest">
+  <App Id="a83fde69-dcd5-470b-9868-5f79fe33ed2e" Name="Draught Services Extension" Publisher="Qixas Group" Brief="" Description="" Version="1.0.0.4" CompatibilityId="0.0.0.0" PrivacyStatement="" EULA="" Help="" HelpBaseUrl="" Url="" Logo="" Platform="19.0.36528.36625" Application="19.5.36567.36700" Runtime="8.1" Target="OnPrem" ShowMyCode="False" />
+  <IdRanges>
+    <IdRange MinObjectId="50000" MaxObjectId="99999" />
+  </IdRanges>
+  <Dependencies>
+    <Dependency Id="58faddaf-9278-4213-a283-b5c7c9069a7c" Name="Nav-to-Net" Publisher="Digital Vantage Point" MinVersion="1.0.5.2023012601" CompatibilityId="0.0.0.0" />
+  </Dependencies>
+  <InternalsVisibleTo />
+  <ScreenShots />
+  <SupportedLocales />
+  <Features />
+  <PreprocessorSymbols />
+  <SuppressWarnings />
+  <ResourceExposurePolicy AllowDebugging="true" AllowDownloadingSource="true" IncludeSourceInSymbolFile="true" />
+  <KeyVaultUrls />
+</Package>

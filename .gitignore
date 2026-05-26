@@ -1,0 +1,7 @@
+.vscode/.alcache/cache*.json
+.alpackages\*.app
+app.json
+.vscode\launch.json
+.vscode\launch.json.bak
+.vscode\rad.json
+.\*.app

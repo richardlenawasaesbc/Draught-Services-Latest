@@ -1,0 +1,70 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "BL",
+            "request": "launch",
+            "type": "al",            
+            "environmentType": "OnPrem",
+            "server": "http://localhost:8080/DS_BC_TEST/",
+            "serverInstance": "DS_BC_TEST",
+            "authentication": "Windows",
+            "breakOnError": true,
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            "tenant": "default",
+            "schemaUpdateMode": "ForceSync"
+        },
+        {
+            "name": "AD",
+            "request": "launch",
+            "type": "al",
+            "environmentType": "OnPrem",
+            "server": "http://localhost:8080/AD_Draught_BC19CU05/",
+            "serverInstance": "AD_Draught_BC19CU05",
+            "authentication": "Windows",
+            "breakOnError": true,
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            "tenant": "default",
+            "schemaUpdateMode": "ForceSync"
+        },
+                {
+            "name": "MGL",
+            "request": "launch",
+            "type": "al",
+            "environmentType": "OnPrem",
+            "server": "http://localhost:8080/DS_BC_MGL",
+            "serverInstance": "DS_BC_MGL",
+            "authentication": "Windows",
+            "breakOnError": "All",
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            "tenant": "default",
+            "port": 9149,
+            "schemaUpdateMode": "ForceSync"
+        },
+        {
+            "name": "SBC",
+            "request": "launch",
+            "type": "al",
+            "environmentType": "OnPrem",
+            "server": "http://nst5:8090/BC19_DS/",
+            "serverInstance": "BC19_DS",
+            "authentication": "Windows",
+            "startupObjectId": 22,
+            "startupObjectType": "Page",
+            "breakOnError": "All",
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            "tenant": "default",
+            "port": 1925,
+            "schemaUpdateMode": "ForceSync"
+        }
+        
+    ]
+}
